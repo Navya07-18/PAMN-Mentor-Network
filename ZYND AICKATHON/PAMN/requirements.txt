@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+requests
+pydantic
+zyndai-agent==0.1.0
+transformers
+sentence-transformers
